@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 430" width="588" height="430" role="img" aria-labelledby="lamb-title lamb-desc">
+  <title id="lamb-title">LAMB — AI Career Hub Project Card</title>
+  <desc id="lamb-desc">MERN stack AI-powered career development platform with animated full-stack architecture pipeline covering React UI, Role-Based JWT Auth, Express REST APIs, and MongoDB with AI Career Assistance.</desc>
+
+  <defs>
+    <!-- Deep Dark Emerald-Navy Canvas -->
+    <linearGradient id="lamb-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#041512"/>
+      <stop offset="50%" stop-color="#07211C"/>
+      <stop offset="100%" stop-color="#050F12"/>
+    </linearGradient>
+
+    <!-- Glowing Emerald Border -->
+    <linearGradient id="lamb-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.58"/>
+    </linearGradient>
+
+    <!-- Top Emerald Accent Line -->
+    <linearGradient id="lamb-top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+
+    <!-- Icon Badge Gradient -->
+    <linearGradient id="lamb-icon-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+
+    <!-- Ambient Top-Right Emerald Glow -->
+    <radialGradient id="lamb-glow" cx="76%" cy="14%" r="68%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#047857" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#041512" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Pipeline Box Surface -->
+    <linearGradient id="lamb-pipe-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#03110E" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#051714" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <!-- Subtle Dot Grid -->
+    <pattern id="lamb-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#34D399" fill-opacity="0.09"/>
+    </pattern>
+
+    <!-- Animated Connector Gradients -->
+    <linearGradient id="lamb-flow-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <linearGradient id="lamb-flow-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="lamb-flow-3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#4ADE80"/>
+    </linearGradient>
+
+    <!-- LAMB Sun Gradient -->
+    <linearGradient id="lamb-sun" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+
+    <clipPath id="lamb-clip">
+      <rect x="0" y="0" width="588" height="430" rx="22"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes lambDashFlow {
+        from { stroke-dashoffset: 20; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes lambPacket {
+        0% { transform: translateX(0px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(302px); opacity: 0; }
+      }
+      @keyframes lambNodePulse {
+        0%, 100% { stroke-opacity: 0.65; }
+        50% { stroke-opacity: 1; }
+      }
+      @keyframes lambSunGlow {
+        0%, 100% { opacity: 0.92; }
+        50% { opacity: 1; }
+      }
+      .lamb-flow {
+        stroke-dasharray: 5 5;
+        animation: lambDashFlow 1.1s linear infinite;
+      }
+      .lamb-packet { animation: lambPacket 3.2s linear infinite; }
+      .lamb-sun-anim { animation: lambSunGlow 3s ease-in-out infinite; }
+      .lamb-node-1 { animation: lambNodePulse 3.2s ease-in-out infinite 0s; }
+      .lamb-node-2 { animation: lambNodePulse 3.2s ease-in-out infinite 0.8s; }
+      .lamb-node-3 { animation: lambNodePulse 3.2s ease-in-out infinite 1.6s; }
+      .lamb-node-4 { animation: lambNodePulse 3.2s ease-in-out infinite 2.4s; }
+    </style>
+  </defs>
+
+  <!-- Card Canvas -->
+  <g clip-path="url(#lamb-clip)">
+    <rect x="0" y="0" width="588" height="430" fill="url(#lamb-bg)"/>
+    <rect x="0" y="0" width="588" height="430" fill="url(#lamb-dots)"/>
+    <rect x="0" y="0" width="588" height="430" fill="url(#lamb-glow)"/>
+    <rect x="0" y="0" width="588" height="3.5" fill="url(#lamb-top-bar)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="586.5" height="428.5" rx="22" fill="none" stroke="url(#lamb-border)" stroke-width="1.5"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(28, 26)">
+    <rect x="0" y="0" width="164" height="26" rx="13" fill="#062920" stroke="#10B981" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="15" cy="13" r="3.2" fill="#34D399"/>
+    <text x="26" y="17" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7" letter-spacing="0.6">FULL-STACK • MERN</text>
+
+    <g transform="translate(432, 4)">
+      <path d="M4 13l7-7M5 6h6v6" fill="none" stroke="#6EE7B7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="19" y="13.5" class="mono" font-size="12" font-weight="600" fill="#A7F3D0">View Repo</text>
+    </g>
+  </g>
+
+  <!-- Custom LAMB Brand Emblem & Title -->
+  <g transform="translate(28, 70)">
+    <!-- Crisp App-Icon Tile with Emerald Ring -->
+    <rect x="0" y="0" width="52" height="52" rx="14" fill="#F8FAFC" stroke="#34D399" stroke-width="1.6"/>
+    <!-- Golden Sun Behind Lamb -->
+    <circle cx="28" cy="25.5" r="10.2" fill="url(#lamb-sun)" class="lamb-sun-anim"/>
+    <!-- Bold Rounded Navy 'L' -->
+    <path d="M 15.6 8.8 C 13.2 8.8 11.6 10.5 11.6 12.8 L 11.6 33.0 C 11.6 38.4 15.6 42.2 21.0 42.2 L 37.2 42.2 C 39.5 42.2 41.2 40.6 41.2 38.4 C 41.2 36.2 39.5 34.6 37.2 34.6 L 26.2 34.6 C 22.0 34.6 19.6 32.2 19.6 28.0 L 19.6 12.8 C 19.6 10.5 18.0 8.8 15.6 8.8 Z" fill="#091C30"/>
+    <!-- White Lamb Head Silhouette Facing Right -->
+    <path d="M 23.0 42.3 C 20.2 40.1 18.1 36.6 17.9 32.8 C 17.7 30.0 18.7 27.6 19.7 26.2 C 17.2 26.0 15.3 24.8 14.7 23.1 C 16.5 22.0 18.7 22.1 20.4 23.0 C 22.1 21.1 24.8 20.5 27.2 21.3 C 29.0 21.9 30.1 23.2 31.1 24.6 C 32.4 25.5 33.5 26.3 33.6 27.4 C 33.7 28.4 32.9 29.2 31.6 29.7 C 31.2 30.6 30.0 31.1 28.4 31.1 C 26.9 32.4 26.3 35.0 27.0 37.8 C 27.4 39.6 28.3 41.1 29.2 42.3 Z" fill="#F8FAFC"/>
+    <!-- Lamb Almond Eye -->
+    <path d="M 26.2 25.5 C 27.1 25.0 28.1 25.2 28.8 25.8 C 28.0 26.4 26.9 26.4 26.2 25.5 Z" fill="#091C30"/>
+
+    <text x="66" y="24" class="sans" font-size="24" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">LAMB — AI Career Hub</text>
+    <text x="66" y="43" class="sans" font-size="13.2" font-weight="600" fill="#34D399">AI-Powered Career Development Platform</text>
+  </g>
+
+  <!-- Purpose Summary -->
+  <text x="28" y="146" class="sans" font-size="13.2" fill="#D1FAE5" fill-opacity="0.90">Full-stack MERN career platform combining AI career assistance,</text>
+  <text x="28" y="166" class="sans" font-size="13.2" fill="#94A3B8">resume building, and role-based workflows for students &amp; recruiters.</text>
+
+  <!-- ===================================================================== -->
+  <!-- ANIMATED FULL-STACK ARCHITECTURE PIPELINE                             -->
+  <!-- ===================================================================== -->
+  <g transform="translate(28, 186)">
+    <rect x="0" y="0" width="532" height="122" rx="14" fill="url(#lamb-pipe-bg)" stroke="#134E3A" stroke-width="1.2"/>
+
+    <!-- Pipeline Header -->
+    <circle cx="19" cy="21" r="3" fill="#34D399"/>
+    <text x="30" y="25" class="mono" font-size="10.2" font-weight="700" fill="#6EE7B7" letter-spacing="1.2">LIVE FULL-STACK PIPELINE</text>
+    <text x="514" y="25" text-anchor="end" class="mono" font-size="9.8" fill="#475569" letter-spacing="0.6">MERN + AI FLOW</text>
+
+    <!-- Animated Dashed Flow Connectors -->
+    <line x1="126" y1="73" x2="150" y2="73" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" class="lamb-flow"/>
+    <line x1="258" y1="73" x2="282" y2="73" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" class="lamb-flow"/>
+    <line x1="390" y1="73" x2="414" y2="73" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" class="lamb-flow"/>
+    <!-- Live Traveling Energy Pulse Along Pipeline Track -->
+    <circle cx="118" cy="73" r="3.4" fill="#A7F3D0" class="lamb-packet"/>
+
+    <!-- Stage 1: React UI -->
+    <g transform="translate(18, 43)">
+      <rect x="0" y="0" width="108" height="60" rx="11" fill="#06211B" stroke="#34D399" stroke-width="1.3" class="lamb-node-1"/>
+      <text x="54" y="26" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#6EE7B7">React UI</text>
+      <text x="54" y="45" text-anchor="middle" class="sans" font-size="10.8" fill="#94A3B8">Resume &amp; Jobs</text>
+    </g>
+
+    <!-- Stage 2: RBAC Auth -->
+    <g transform="translate(150, 43)">
+      <rect x="0" y="0" width="108" height="60" rx="11" fill="#072221" stroke="#2DD4BF" stroke-width="1.3" class="lamb-node-2"/>
+      <text x="54" y="26" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#5EEAD4">Role Auth</text>
+      <text x="54" y="45" text-anchor="middle" class="sans" font-size="10.8" fill="#94A3B8">JWT Guards</text>
+    </g>
+
+    <!-- Stage 3: Express API -->
+    <g transform="translate(282, 43)">
+      <rect x="0" y="0" width="108" height="60" rx="11" fill="#071C29" stroke="#38BDF8" stroke-width="1.3" class="lamb-node-3"/>
+      <text x="54" y="26" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#7DD3FC">Node API</text>
+      <text x="54" y="45" text-anchor="middle" class="sans" font-size="10.8" fill="#94A3B8">Express REST</text>
+    </g>
+
+    <!-- Stage 4: MongoDB + AI -->
+    <g transform="translate(414, 43)">
+      <rect x="0" y="0" width="100" height="60" rx="11" fill="#0A2418" stroke="#4ADE80" stroke-width="1.3" class="lamb-node-4"/>
+      <text x="50" y="26" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#86EFAC">DB + AI</text>
+      <text x="50" y="45" text-anchor="middle" class="sans" font-size="10.8" fill="#94A3B8">Mongo &amp; Coach</text>
+    </g>
+  </g>
+
+  <!-- Tech Stack Pills -->
+  <g transform="translate(28, 328)">
+    <rect x="0" y="0" width="84" height="30" rx="9" fill="#071F1A" stroke="#14533E" stroke-width="1"/>
+    <circle cx="14" cy="15" r="3.4" fill="#34D399"/>
+    <text x="25" y="19" class="sans" font-size="12" font-weight="600" fill="#ECFDF5">React</text>
+
+    <rect x="94" y="0" width="92" height="30" rx="9" fill="#071F1A" stroke="#14533E" stroke-width="1"/>
+    <circle cx="108" cy="15" r="3.4" fill="#10B981"/>
+    <text x="119" y="19" class="sans" font-size="12" font-weight="600" fill="#ECFDF5">Node.js</text>
+
+    <rect x="196" y="0" width="108" height="30" rx="9" fill="#071F1A" stroke="#14533E" stroke-width="1"/>
+    <circle cx="210" cy="15" r="3.4" fill="#6EE7B7"/>
+    <text x="221" y="19" class="sans" font-size="12" font-weight="600" fill="#ECFDF5">Express.js</text>
+
+    <rect x="314" y="0" width="104" height="30" rx="9" fill="#071F1A" stroke="#14533E" stroke-width="1"/>
+    <circle cx="328" cy="15" r="3.4" fill="#4ADE80"/>
+    <text x="339" y="19" class="sans" font-size="12" font-weight="600" fill="#ECFDF5">MongoDB</text>
+
+    <rect x="428" y="0" width="104" height="30" rx="9" fill="#071F1A" stroke="#14533E" stroke-width="1"/>
+    <circle cx="442" cy="15" r="3.4" fill="#2DD4BF"/>
+    <text x="453" y="19" class="sans" font-size="12" font-weight="600" fill="#ECFDF5">REST APIs</text>
+  </g>
+
+  <!-- Bottom Capabilities Footer -->
+  <line x1="28" y1="376" x2="560" y2="376" stroke="#10382C" stroke-width="1"/>
+  <text x="28" y="400" class="mono" font-size="10.8" fill="#6EE7B7" fill-opacity="0.82">AI Career Assistant  •  Resume Builder  •  Role-Based Auth  •  MERN</text>
+</svg>
